@@ -14,7 +14,6 @@ Welcome to the BOTDUO wiki!
      - When app is started, It shows the 'calendar widget'.  
    2. Weather information.
      - When you click weather button, you can see new screen with weather information.
-     - 
    3. Alarm.
      - When you click Alarm button, you can set the alarm.
      - you can set the alarm song.
